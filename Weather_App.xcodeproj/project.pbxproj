@@ -7,23 +7,31 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		044C0D742EC690FA0052BD73 /* ChangeCityVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C0D732EC690F90052BD73 /* ChangeCityVC.swift */; };
+		044C0D762EC694810052BD73 /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044C0D752EC694810052BD73 /* City.swift */; };
 		04EE47F72EC54A3600EB02CB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EE47F62EC54A3600EB02CB /* AppDelegate.swift */; };
 		04EE47F92EC54A3600EB02CB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EE47F82EC54A3600EB02CB /* SceneDelegate.swift */; };
-		04EE47FB2EC54A3600EB02CB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EE47FA2EC54A3600EB02CB /* ViewController.swift */; };
+		04EE47FB2EC54A3600EB02CB /* MainVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04EE47FA2EC54A3600EB02CB /* MainVC.swift */; };
 		04EE47FE2EC54A3600EB02CB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 04EE47FC2EC54A3600EB02CB /* Main.storyboard */; };
 		04EE48002EC54A3B00EB02CB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04EE47FF2EC54A3B00EB02CB /* Assets.xcassets */; };
 		04EE48032EC54A3B00EB02CB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 04EE48012EC54A3B00EB02CB /* LaunchScreen.storyboard */; };
+		9F08D5AC109D6C933693B512 /* Pods_Weather_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53B2E37E9D472D6102AF4D49 /* Pods_Weather_App.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		044C0D732EC690F90052BD73 /* ChangeCityVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangeCityVC.swift; sourceTree = "<group>"; };
+		044C0D752EC694810052BD73 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
 		04EE47F32EC54A3600EB02CB /* Weather_App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather_App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		04EE47F62EC54A3600EB02CB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		04EE47F82EC54A3600EB02CB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		04EE47FA2EC54A3600EB02CB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		04EE47FA2EC54A3600EB02CB /* MainVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainVC.swift; sourceTree = "<group>"; };
 		04EE47FD2EC54A3600EB02CB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		04EE47FF2EC54A3B00EB02CB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		04EE48022EC54A3B00EB02CB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		04EE48042EC54A3B00EB02CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1064962F1BB4DB7332EF5180 /* Pods-Weather_App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Weather_App.release.xcconfig"; path = "Target Support Files/Pods-Weather_App/Pods-Weather_App.release.xcconfig"; sourceTree = "<group>"; };
+		53B2E37E9D472D6102AF4D49 /* Pods_Weather_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Weather_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B74C57EC9654F77607CA419 /* Pods-Weather_App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Weather_App.debug.xcconfig"; path = "Target Support Files/Pods-Weather_App/Pods-Weather_App.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +39,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9F08D5AC109D6C933693B512 /* Pods_Weather_App.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -42,6 +51,8 @@
 			children = (
 				04EE47F52EC54A3600EB02CB /* Weather_App */,
 				04EE47F42EC54A3600EB02CB /* Products */,
+				E1B768D22E0E2CFDEF5EAB35 /* Pods */,
+				220AF2031955311A962EAA53 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,13 +69,32 @@
 			children = (
 				04EE47F62EC54A3600EB02CB /* AppDelegate.swift */,
 				04EE47F82EC54A3600EB02CB /* SceneDelegate.swift */,
-				04EE47FA2EC54A3600EB02CB /* ViewController.swift */,
+				04EE47FA2EC54A3600EB02CB /* MainVC.swift */,
 				04EE47FC2EC54A3600EB02CB /* Main.storyboard */,
+				044C0D732EC690F90052BD73 /* ChangeCityVC.swift */,
+				044C0D752EC694810052BD73 /* City.swift */,
 				04EE47FF2EC54A3B00EB02CB /* Assets.xcassets */,
 				04EE48012EC54A3B00EB02CB /* LaunchScreen.storyboard */,
 				04EE48042EC54A3B00EB02CB /* Info.plist */,
 			);
 			path = Weather_App;
+			sourceTree = "<group>";
+		};
+		220AF2031955311A962EAA53 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				53B2E37E9D472D6102AF4D49 /* Pods_Weather_App.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E1B768D22E0E2CFDEF5EAB35 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				6B74C57EC9654F77607CA419 /* Pods-Weather_App.debug.xcconfig */,
+				1064962F1BB4DB7332EF5180 /* Pods-Weather_App.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -74,9 +104,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 04EE48072EC54A3B00EB02CB /* Build configuration list for PBXNativeTarget "Weather_App" */;
 			buildPhases = (
+				D95C4FBD86A3C93F08B429B6 /* [CP] Check Pods Manifest.lock */,
 				04EE47EF2EC54A3600EB02CB /* Sources */,
 				04EE47F02EC54A3600EB02CB /* Frameworks */,
 				04EE47F12EC54A3600EB02CB /* Resources */,
+				3BD890A9A201011EC35EFEE7 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -133,12 +165,56 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		3BD890A9A201011EC35EFEE7 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Weather_App/Pods-Weather_App-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Weather_App/Pods-Weather_App-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Weather_App/Pods-Weather_App-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D95C4FBD86A3C93F08B429B6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Weather_App-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		04EE47EF2EC54A3600EB02CB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				04EE47FB2EC54A3600EB02CB /* ViewController.swift in Sources */,
+				04EE47FB2EC54A3600EB02CB /* MainVC.swift in Sources */,
+				044C0D762EC694810052BD73 /* City.swift in Sources */,
+				044C0D742EC690FA0052BD73 /* ChangeCityVC.swift in Sources */,
 				04EE47F72EC54A3600EB02CB /* AppDelegate.swift in Sources */,
 				04EE47F92EC54A3600EB02CB /* SceneDelegate.swift in Sources */,
 			);
@@ -284,6 +360,7 @@
 		};
 		04EE48082EC54A3B00EB02CB /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6B74C57EC9654F77607CA419 /* Pods-Weather_App.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -312,6 +389,7 @@
 		};
 		04EE48092EC54A3B00EB02CB /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1064962F1BB4DB7332EF5180 /* Pods-Weather_App.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
